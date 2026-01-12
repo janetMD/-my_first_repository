@@ -1,0 +1,35 @@
+# Data files (may contain PHI or sensitive information)
+data/
+*.txt
+*.csv
+*.xlsx
+*.xls
+
+# Output files
+output/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# R specific
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# RStudio files
+.Rproj.user/
+
+# renv (if using)
+renv/
+renv.lock
+
+# Temporary files
+*~
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
